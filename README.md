@@ -1,125 +1,115 @@
-# 🔐 User Authentication UI
+# AuthApp
 
-## ✨ Features
-
-| Feature | Details |
-|---|---|
-| 🔑 Login Page | Email + password validation, hardcoded credentials, error messages |
-| 📝 Register Page | 4-field form with validation, success message, redirect |
-| 🔒 Forgot Password | Mock email flow with success feedback |
-| 🏠 Home Page | Welcome message, user info display, logout |
-| 🛡️ Protected Routes | Can't access Home without login |
-| 💾 Persistent Login | `localStorage` keeps you logged in on refresh |
-| ⏳ Loading Spinner | Simulated async with spinner + disabled button |
-| 📱 Responsive | Works on mobile and desktop |
+A clean and simple user authentication interface built using React. This project demonstrates login, registration, and password recovery functionality using frontend-only logic.
 
 ---
 
-## 🚀 Getting Started
+## Features
 
-### Prerequisites
-
-- [Node.js](https://nodejs.org/) v18 or higher
-- npm (comes with Node.js)
-
-### Installation
-
-```bash
-# 1. Clone or download this project
-cd user-auth-ui
-
-# 2. Install dependencies
-npm install
-
-# 3. Start the development server
-npm run dev
-```
-
-Open your browser at **http://localhost:5173**
+* Login with validation
+* Hardcoded authentication
+* User registration (mock)
+* Forgot password functionality
+* Home page with welcome message
+* Logout functionality
+* Route protection
+* LocalStorage session handling
+* Reusable components
+* Clean and minimal UI
 
 ---
 
-## 🔑 Test Credentials
+## Tech Stack
 
-Use these to log in on the Login page:
-
-| Field    | Value             |
-|----------|-------------------|
-| Email    | test@example.com  |
-| Password | 123456            |
+* React (Vite)
+* React Router DOM
+* JavaScript (ES6)
+* CSS (custom styling)
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 src/
-├── components/
-│   ├── InputField.jsx     # Reusable labeled input with error display
-│   ├── Button.jsx         # Reusable button (primary/secondary/danger)
-│   ├── Loader.jsx         # Spinning loading indicator
-│   ├── Navbar.jsx         # Top nav bar (shown on Home)
-│   └── FormContainer.jsx  # Centered card wrapper for forms
-│
-├── pages/
-│   ├── Login.jsx          # Login form with auth logic
-│   ├── Register.jsx       # Registration form
-│   ├── ForgotPassword.jsx # Forgot password (mocked)
-│   └── Home.jsx           # Protected home page
-│
-├── routes/
-│   └── AppRoutes.jsx      # All routes + ProtectedRoute guard
-│
-├── utils/
-│   └── validation.js      # Pure validation helper functions
-│
-├── App.jsx                # Root component (adds BrowserRouter)
-├── main.jsx               # React DOM entry point
-└── styles.css             # All CSS (no frameworks)
+ ├── components/
+ ├── pages/
+ ├── routes/
+ ├── utils/
+ ├── App.jsx
+ ├── main.jsx
+ └── styles.css
 ```
 
 ---
 
-## 🗺️ Pages & Routes
+## Setup Instructions
 
-| URL | Page | Access |
-|-----|------|--------|
-| `/login` | Login | Public |
-| `/register` | Register | Public |
-| `/forgot-password` | Forgot Password | Public |
-| `/home` | Home | 🔒 Protected |
+### 1. Clone Repository
 
----
-
-## 🛠️ Tech Stack
-
-- **React 18** — UI library
-- **React Router v6** — Client-side routing
-- **Vite** — Lightning-fast build tool
-- **CSS (vanilla)** — No frameworks, just clean CSS variables
-
----
-
-## 📦 Build for Production
-
-```bash
-npm run build
+```
+git clone https://github.com/your-username/AuthApp.git
 ```
 
-Output goes into the `dist/` folder. Deploy it to any static host (Netlify, Vercel, GitHub Pages, etc.).
+### 2. Navigate to Project
+
+```
+cd AuthApp
+```
+
+### 3. Install Dependencies
+
+```
+npm install
+```
+
+### 4. Run Project
+
+```
+npm run dev
+```
+
+### 5. Open in Browser
+
+```
+http://localhost:5173/
+```
 
 ---
 
-## 💡 Beginner Tips
+## Demo Credentials
 
-- All form state is managed with `useState` — no Redux needed
-- `localStorage` acts as the "database" for persisting login
-- `ProtectedRoute` in `AppRoutes.jsx` is the key to route guarding
-- The `validation.js` file keeps all form rules in one clean place
-- Each component has comments explaining what it does and why
+```
+Email: test@example.com
+Password: 123456
+```
 
 ---
 
-## 📄 License
+## Design Approach
 
-MIT — free to use for learning and projects.
+* Focused on clean UI and user experience
+* Used component-based architecture
+* Kept logic simple and maintainable
+* Avoided unnecessary complexity
+
+---
+
+## Assignment Context
+
+This project was developed as part of a ReactJS assessment to demonstrate understanding of core frontend concepts including routing, state management, and component design.
+
+---
+
+## Future Improvements
+
+* Backend authentication (JWT)
+* API integration
+* Form validation libraries
+* Enhanced UI/UX
+
+---
+
+## Author
+
+Prachiti Railkar

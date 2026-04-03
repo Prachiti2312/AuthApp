@@ -48,7 +48,7 @@ src/
 ### 1. Clone Repository
 
 ```
-git clone https://github.com/your-username/AuthApp.git
+git clone https://github.com/Prachiti2312/AuthApp.git
 ```
 
 ### 2. Navigate to Project
